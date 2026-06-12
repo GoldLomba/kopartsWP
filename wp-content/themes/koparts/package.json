@@ -1,0 +1,13 @@
+{
+  "name": "koparts-theme",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build:css": "tailwindcss -i assets/css/tailwind.css -o assets/css/main.css --minify",
+    "watch:css": "tailwindcss -i assets/css/tailwind.css -o assets/css/main.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.17",
+    "tailwindcss": "^4.1.17"
+  }
+}

@@ -1,0 +1,13 @@
+/*
+Theme Name: KO PARTS
+Theme URI: https://koparts.ru
+Author: KO PARTS
+Description: Тема интернет-магазина новых двигателей Daewoo, Hyundai, KIA. Перенос React-сайта koparts на WordPress.
+Version: 1.0.0
+Requires at least: 6.0
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+Text Domain: koparts
+*/
+
+/* Стили подключаются из assets/css/main.css (собранный Tailwind). */

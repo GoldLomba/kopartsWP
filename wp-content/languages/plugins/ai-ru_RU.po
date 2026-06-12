@@ -1,0 +1,1822 @@
+# Translation of Plugins - AI - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - AI - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-05-20 12:35:48+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - AI - Stable (latest release)\n"
+
+#: includes/Logging/REST/AI_Request_Log_Controller.php:274
+msgid "Filter logs until this date (YYYY-MM-DD HH:MM:SS)."
+msgstr "Фильтровать журналы до этой даты (ГГГГ-ММ-ДД ЧЧ:ММ:СС)."
+
+#: includes/Logging/REST/AI_Request_Log_Controller.php:279
+msgid "Search in operations, request previews, response previews, and error messages."
+msgstr "Поиск в операциях, предварительный просмотр запросов, предварительный просмотр ответов и сообщения об ошибках."
+
+#: includes/Logging/REST/AI_Request_Log_Controller.php:284
+msgid "Filter by tokens: \"gt:N\", \"lt:N\", or \"none\"."
+msgstr "Фильтровать по токенам: «gt:N», «lt:N» или «none»."
+
+#: includes/Logging/REST/AI_Request_Log_Controller.php:289
+msgid "Current page of the collection."
+msgstr "Текущая страница коллекции."
+
+#: includes/Logging/REST/AI_Request_Log_Controller.php:295
+msgid "Maximum number of items per page."
+msgstr "Максимальное количество элементов на странице."
+
+#: includes/Logging/REST/AI_Request_Log_Controller.php:302
+msgid "Sort collection by attribute."
+msgstr "Сортировка коллекции по атрибуту."
+
+#: includes/Logging/REST/AI_Request_Log_Controller.php:308
+msgid "Order sort attribute ascending or descending."
+msgstr "Атрибут сортировки по возрастанию или убыванию."
+
+#: includes/Logging/REST/AI_Request_Log_Controller.php:314
+msgid "Cursor ID for cursor-based pagination (use with cursor_timestamp)."
+msgstr "Идентификатор курсора для нумерации страниц на основе курсора (используйте с cursor_timestamp)."
+
+#: includes/Logging/REST/AI_Request_Log_Controller.php:319
+msgid "Cursor timestamp for cursor-based pagination (use with cursor_id)."
+msgstr "Временная метка курсора для нумерации страниц на основе курсора (используйте с cursor_id)."
+
+#: includes/Connector_Approval/Admin_Notice.php:171
+msgid "Review requests"
+msgstr "Просмотр запросов"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:183
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:274
+msgid "&larr; Back to List"
+msgstr "&larr;Вернуться к списку"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:517
+msgid "<strong>Plugin</strong>: Registered by an active plugin."
+msgstr "<strong>Плагин</strong>: зарегистрирован активным плагином."
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:172
+msgid "Low Toxicity (<40%)"
+msgstr "Низкая токсичность (<40%)"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:180
+msgid "Medium Toxicity (40%-69%)"
+msgstr "Средняя токсичность (40–69%)"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:188
+msgid "High Toxicity (>=70%)"
+msgstr "Высокая токсичность (>=70%)"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:461
+msgid "Filter by Sentiment"
+msgstr "Фильтровать по настроению"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:475
+msgid "Filter by Toxicity"
+msgstr "Фильтровать по токсичности"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:477
+msgid "All Toxicities"
+msgstr "Все токсичности"
+
+#: includes/Experiments/Editorial_Notes/Editorial_Notes.php:44
+msgid "Editorial Notes"
+msgstr "Редакционные примечания"
+
+#: includes/Experiments/Editorial_Updates/Editorial_Updates.php:46
+msgid "Editorial Updates"
+msgstr "Редакционные обновления"
+
+#. translators: %d: user ID.
+#: includes/Logging/AI_Request_Log_Manager.php:244
+msgid "User #%d"
+msgstr "Пользователь #%d"
+
+#: includes/Logging/AI_Request_Log_Page.php:48
+#: includes/Logging/AI_Request_Log_Page.php:49
+#: build-scripts/admin/ai-request-logs.js:155
+msgid "AI Request Logs"
+msgstr "Журналы запросов ИИ"
+
+#: includes/Logging/Logging_Http_Transporter.php:408
+msgid "WordPress Core"
+msgstr "Ядро WordPress"
+
+#: includes/Logging/REST/AI_Request_Log_Controller.php:184
+msgid "Log entry not found."
+msgstr "Запись в журнале не найдена."
+
+#. translators: %d: Number of deleted logs.
+#: includes/Logging/REST/AI_Request_Log_Controller.php:232
+msgid "Successfully purged %d log entries."
+msgstr "Успешно удалено %d записей журнала."
+
+#: includes/Logging/REST/AI_Request_Log_Controller.php:247
+msgid "Filter by log type."
+msgstr "Фильтровать по типу журнала."
+
+#: includes/Logging/REST/AI_Request_Log_Controller.php:253
+msgid "Filter by status."
+msgstr "Фильтровать по статусу."
+
+#: includes/Logging/REST/AI_Request_Log_Controller.php:259
+msgid "Filter by AI provider."
+msgstr "Фильтровать по поставщику ИИ."
+
+#: includes/Logging/REST/AI_Request_Log_Controller.php:264
+msgid "Filter by user ID."
+msgstr "Фильтровать по идентификатору пользователя."
+
+#: includes/Logging/REST/AI_Request_Log_Controller.php:269
+msgid "Filter logs from this date (YYYY-MM-DD HH:MM:SS)."
+msgstr "Фильтровать журналы за эту дату (ГГГГ-ММ-ДД ЧЧ:ММ:СС)."
+
+#: includes/Experiments/Connector_Approval/Connector_Approval.php:65
+msgid "Connector Approval"
+msgstr "Одобрение подключения"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:463
+msgid "All Sentiments"
+msgstr "Все настроения"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:757
+#: build-scripts/experiments/comment-moderation.js:1
+msgid "Failed"
+msgstr "Не выполнено"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:898
+msgid "Settings → Connectors"
+msgstr "Настройки → Подключения"
+
+#: includes/Experiments/Connector_Approval/Admin_Page.php:79
+#: includes/Experiments/Connector_Approval/Admin_Page.php:80
+#: includes/Experiments/Connector_Approval/Admin_Page.php:124
+msgid "Connector Approvals"
+msgstr "Одобрение подключений"
+
+#: includes/Experiments/Connector_Approval/Connector_Approval.php:66
+msgid "Require explicit administrator approval before plugins or themes can use AI connectors configured on this site. Note this is an experimental, proof-of-concept feature and as such, issues may be encountered. Feedback welcome and desired to help shape the feature."
+msgstr "Требуется явное одобрение администратора, прежде чем плагины или темы смогут использовать подключения ИИ, настроенные на этом сайте. Обратите внимание, что это экспериментальная функция, подтверждающая концепцию, поэтому могут возникнуть проблемы. Обратная связь приветствуется и желает помочь в формировании этой функции."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:516
+msgid "<strong>Core</strong>: Built into WordPress itself."
+msgstr "<strong>Ядро</strong>: встроен в WordPress."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:518
+msgid "<strong>Theme</strong>: Registered by the active theme."
+msgstr "<strong>Тема</strong>: зарегистрирован активной темой."
+
+#: includes/Experiments/AI_Request_Logging/AI_Request_Logging.php:45
+msgid "AI Request Logging"
+msgstr "Регистрация запросов ИИ"
+
+#: includes/Connector_Approval/REST_Controller.php:173
+msgid "Plugin basename and connector ID are required."
+msgstr "Требуется базовое имя плагина и ID подключения."
+
+#: includes/Connector_Approval/REST_Controller.php:203
+msgid "No pending approval request matches the provided key."
+msgstr "Ни один ожидающий запрос на одобрение не соответствует предоставленному ключу."
+
+#. translators: 1: Connector ID. 2: Calling plugin/theme basename.
+#: includes/Connector_Approval/Http_Guard.php:170
+msgid "The \"%1$s\" AI connector has not been approved for use by \"%2$s\"."
+msgstr "ИИ подключение \"%1$s\" не одобрено для использования \"%2$s\"."
+
+#: includes/Experiments/AI_Request_Logging/AI_Request_Logging.php:46
+msgid "Logs AI requests for observability and debugging. View detailed logs under Tools."
+msgstr "Регистрирует запросы ИИ для наблюдения и отладки. Просмотрите подробные журналы в разделе «Инструменты»."
+
+#. translators: %s: Link to connectors settings page.
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:897
+msgid "This feature requires a valid AI Connector to function properly. Please set up a provider to use this feature in %s."
+msgstr "Для правильной работы этой функции требуется действительное подключение ИИ. Пожалуйста, настройте поставщика для использования этой функции в %s."
+
+#: includes/Experiments/Connector_Approval/Admin_Page.php:125
+msgid "Control which plugins and themes are allowed to use each AI connector on this site. Prompts from unapproved callers are prevented and listed below for review."
+msgstr "Контролируйте, каким плагинам и темам разрешено использовать каждое подключение ИИ на этом сайте. Подсказки из неодобреных источников блокируются и перечислены ниже для просмотра."
+
+#: includes/Experiments/Editorial_Notes/Editorial_Notes.php:45
+msgid "Adds editorial suggestions to posts block-by-block, covering Accessibility, Readability, Grammar, and SEO. Requires an AI connector that includes support for text generation models."
+msgstr "Добавляет редакционные предложения к сообщениям блок за блоком, включая доступность, читабельность, грамматику и SEO. Требуется подключение ИИ, которое включает поддержку моделей генерации текста."
+
+#: includes/Experiments/Editorial_Updates/Editorial_Updates.php:47
+msgid "Applies pending editorial Notes to your content automatically. Requires an AI connector that includes support for text generation models."
+msgstr "Автоматически применяет ожидающие редакционные примечания к содержимому .Требуется подключение ИИ, которое включает поддержку моделей генерации текста."
+
+#. translators: %d: number of pending approval requests.
+#: includes/Connector_Approval/Admin_Notice.php:161
+msgid "%d plugin or theme is requesting access to an AI connector."
+msgid_plural "%d plugins or themes are requesting access to AI connectors."
+msgstr[0] "Плагины или темы запрашивают доступ к ИИ подключению: %d."
+msgstr[1] "Плагины или темы запрашивают доступ к ИИ подключению: %d."
+msgstr[2] "Плагины или темы запрашивают доступ к ИИ подключению: %d."
+
+#: includes/Abilities/Comment_Moderation/Comment_Analysis.php:38
+msgid "The ID of the comment to analyze."
+msgstr "Идентификатор комментария для анализа."
+
+#: includes/Abilities/Comment_Moderation/Comment_Analysis.php:56
+msgid "The analyzed comment ID."
+msgstr "Идентификатор анализируемого комментария."
+
+#: includes/Abilities/Comment_Moderation/Comment_Analysis.php:62
+msgid "Toxicity score from 0 (not toxic) to 1 (highly toxic)."
+msgstr "Оценка токсичности от 0 (нетоксично) до 1 (высокотоксично)."
+
+#: includes/Abilities/Comment_Moderation/Comment_Analysis.php:67
+msgid "The sentiment of the comment."
+msgstr "Настроение комментария."
+
+#: includes/Abilities/Comment_Moderation/Comment_Analysis.php:101
+msgid "Comment ID is required."
+msgstr "Требуется идентификатор комментария."
+
+#. translators: %d: Comment ID.
+#: includes/Abilities/Comment_Moderation/Comment_Analysis.php:112
+msgid "Comment with ID %d not found."
+msgstr "Комментарий с идентификатором %d не найден."
+
+#: includes/Abilities/Comment_Moderation/Comment_Analysis.php:124
+msgid "This comment is already being analyzed."
+msgstr "Этот комментарий уже анализируется."
+
+#: includes/Abilities/Comment_Moderation/Comment_Analysis.php:162
+msgid "You do not have permission to analyze comments."
+msgstr "У вас нет разрешения на анализ комментариев."
+
+#: includes/Abilities/Comment_Moderation/Comment_Analysis.php:283
+msgid "Comment analysis failed. Please ensure you have a connected provider that supports text generation."
+msgstr "Анализ комментариев не удался.Убедитесь, что у вас есть подключенный провайдер, который поддерживает генерацию текста."
+
+#: includes/Abilities/Content_Resizing/Content_Resizing.php:54
+msgid "The ID of the post to resize content for."
+msgstr "Идентификатор публикации, размер содержимого которой требуется изменить."
+
+#: includes/Abilities/Content_Resizing/Content_Resizing.php:58
+msgid "The block content to resize."
+msgstr "Содержимое блока, размер которого нужно изменить."
+
+#: includes/Abilities/Content_Resizing/Content_Resizing.php:64
+msgid "The resizing action to perform."
+msgstr "Действие по изменению размера, которое необходимо выполнить."
+
+#: includes/Abilities/Content_Resizing/Content_Resizing.php:78
+msgid "The resized content."
+msgstr "Измененный размер содержимого."
+
+#: includes/Abilities/Content_Resizing/Content_Resizing.php:104
+msgid "Content is required to resize."
+msgstr "Содержимое необходимо изменить в размере."
+
+#. translators: %d: Minimum word count.
+#: includes/Abilities/Content_Resizing/Content_Resizing.php:117
+msgid "A minimum of %d words is required to shorten the content."
+msgstr "Для сокращения содержимого требуется минимум %d слов."
+
+#: includes/Abilities/Content_Resizing/Content_Resizing.php:137
+msgid "No resized content was generated."
+msgstr "Содержимое с измененным размером не было создано."
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:222
+msgid "Comment Moderation"
+msgstr "Модерация комментариев"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:280
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:347
+msgid "Comment Analysis"
+msgstr "Анализ комментариев"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:375
+msgid "Sentiment"
+msgstr "Настроение"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:376
+msgid "Toxicity"
+msgstr "Токсичность"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:141
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:142
+msgid "Positive"
+msgstr "Позитивный"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:153
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:154
+msgid "Negative"
+msgstr "Отрицательный"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:147
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:148
+msgid "Neutral"
+msgstr "Нейтральный"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:187
+msgid "High"
+msgstr "Высокий"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:171
+msgid "Low"
+msgstr "Низкий"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:730
+msgid "Queued"
+msgstr "В очереди"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:745
+#: build-scripts/experiments/comment-moderation.js:1
+msgid "Analyzing…"
+msgstr "Анализ…"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:774
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:882
+msgid "Analyze Sentiment and Toxicity"
+msgstr "Анализ настроений и токсичности"
+
+#. translators: %s: Capability slug.
+#: includes/REST/Models_Controller.php:185
+msgid "Unsupported capability: %s"
+msgstr "Неподдерживаемая возможность: %s"
+
+#: includes/Abilities/Comment_Moderation/Comment_Analysis.php:260
+msgid "Failed to parse AI response."
+msgstr "Не удалось проанализировать ответ ИИ."
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:179
+msgid "Medium"
+msgstr "Средний"
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:881
+msgid "Analyze this comment"
+msgstr "Проанализировать этот комментарий"
+
+#: includes/Experiments/Content_Resizing/Content_Resizing.php:41
+msgid "Content Resizing"
+msgstr "Изменение размера содержимого"
+
+#: includes/Experiments/Content_Resizing/Content_Resizing.php:42
+msgid "Shorten, expand, or rephrase selected block content. Requires an AI connector that includes support for text generation models."
+msgstr "Сократите, расширьте или перефразируйте содержимое выбранного блока. Требуется подключение ИИ, которое включает поддержку моделей генерации текста."
+
+#: includes/REST/Models_Controller.php:117
+msgid "AI client is not available."
+msgstr "ИИ-клиент недоступен."
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:281
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:348
+msgid "Analyzes a comment for toxicity and sentiment."
+msgstr "Анализирует комментарий на предмет токсичности и настроения."
+
+#: includes/Abilities/Content_Resizing/Content_Resizing.php:175
+msgid "You do not have permission to resize content."
+msgstr "У вас нет разрешения на изменение размера содержимого."
+
+#: includes/Abilities/Content_Resizing/Content_Resizing.php:231
+msgid "Content resizing failed. Please ensure you have a connected provider that supports text generation."
+msgstr "Не удалось изменить размер содержимого. Убедитесь, что у вас есть подключенный поставщик, который поддерживает генерацию текста."
+
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:223
+msgid "Automatically moderate comments based on toxicity detection and sentiment analysis. Requires an AI connector that includes support for text generation models."
+msgstr "Автоматически модерируйте комментарии на основе обнаружения токсичности и анализа настроений. Требуется подключение ИИ, которое включает поддержку моделей генерации текста."
+
+#. translators: %d: Number of comments queued for analysis.
+#: includes/Experiments/Comment_Moderation/Comment_Moderation.php:840
+msgid "%d comment queued for analysis."
+msgid_plural "%d comments queued for analysis."
+msgstr[0] "Очередь комментариев для анализа: %d."
+msgstr[1] "Очередь комментариев для анализа: %d."
+msgstr[2] "Очередь комментариев для анализа: %d."
+
+#: includes/Abilities/Content_Classification/Content_Classification.php:208
+msgid "No taxonomy suggestions were generated."
+msgstr "Никаких предложений по таксономии не было создано."
+
+#: includes/Abilities/Editorial_Updates/Editorial_Updates.php:49
+msgid "The content of the block to refine."
+msgstr "Содержимое блока для уточнения."
+
+#: includes/Abilities/Editorial_Updates/Editorial_Updates.php:56
+msgid "The feedback Notes to apply to the block."
+msgstr "Примечания обратной связи, применимые к блоку."
+
+#: includes/Abilities/Editorial_Updates/Editorial_Updates.php:64
+msgid "ID of the post being modified."
+msgstr "Идентификатор изменяемого сообщения."
+
+#: includes/Abilities/Editorial_Updates/Editorial_Updates.php:81
+msgid "The updated block content after applying feedback."
+msgstr "Обновленное содержимое блока после применения отзыва."
+
+#: includes/Abilities/Editorial_Updates/Editorial_Updates.php:108
+msgid "Block content is required to perform refinement."
+msgstr "Содержимое блока необходимо для выполнения уточнения."
+
+#: includes/Abilities/Editorial_Updates/Editorial_Updates.php:123
+msgid "At least one note is required to perform refinement."
+msgstr "Для выполнения уточнения необходима хотя бы одна заметка."
+
+#: includes/Abilities/Editorial_Updates/Editorial_Updates.php:183
+msgid "You do not have permission to run AI refinements."
+msgstr "У вас нет разрешения на запуск усовершенствований ИИ."
+
+#: includes/Admin/Dashboard/AI_Capabilities_Widget.php:208
+msgid "Text Generation"
+msgstr "Генерация текста"
+
+#: includes/Admin/Dashboard/AI_Capabilities_Widget.php:210
+msgid "Text to Speech"
+msgstr "Преобразование текста в речь"
+
+#: includes/Admin/Dashboard/AI_Capabilities_Widget.php:211
+msgid "Speech Generation"
+msgstr "Генерация речи"
+
+#: includes/Admin/Dashboard/AI_Capabilities_Widget.php:212
+msgid "Music Generation"
+msgstr "Генерация музыки"
+
+#: includes/Admin/Dashboard/AI_Capabilities_Widget.php:213
+msgid "Video Generation"
+msgstr "Создание видео"
+
+#: includes/Admin/Dashboard/AI_Capabilities_Widget.php:214
+msgid "Embedding Generation"
+msgstr "Встраивание генерации"
+
+#: includes/Admin/Dashboard/AI_Capabilities_Widget.php:215
+msgid "Chat History"
+msgstr "История чата"
+
+#: includes/Admin/Dashboard/AI_Status_Widget.php:89
+msgid "Configure an AI provider"
+msgstr "Настройка поставщика ИИ"
+
+#: includes/Admin/Dashboard/AI_Status_Widget.php:158
+msgid "Features"
+msgstr "Функции"
+
+#: includes/Admin/Dashboard/AI_Status_Widget.php:172
+msgid "Manage Features"
+msgstr "Управление функциями"
+
+#: includes/Admin/Dashboard/AI_Status_Widget.php:191
+msgid "Manage Experiments"
+msgstr "Управление экспериментами"
+
+#: includes/Admin/Dashboard/Dashboard_Widgets.php:76
+msgid "AI Status"
+msgstr "Статус ИИ"
+
+#. translators: %1$s: The RTL style filename.
+#: includes/Asset_Loader.php:156
+msgid "RTL stylesheet \"%1$s\" is missing and will not be available."
+msgstr "Таблица стилей RTL «%1$s» отсутствует и не будет доступна."
+
+#. translators: %1$s: The asset filename.
+#: includes/Asset_Loader.php:210
+msgid "Asset file for \"%1$s\" is missing and cannot be registered."
+msgstr "Файл ресурса для \"%1$s\" отсутствует и не может быть зарегистрирован."
+
+#. translators: %1$s: The asset filename.
+#: includes/Asset_Loader.php:224
+msgid "Asset file for \"%1$s\" is invalid and cannot be registered."
+msgstr "Файл ресурса для \"%1$s\" недействителен и не может быть зарегистрирован."
+
+#. translators: %s: Class name.
+#: includes/Main.php:212
+msgid "The %s class should not be cloned."
+msgstr "Класс %s не следует клонировать."
+
+#. translators: %s: Class name.
+#: includes/Main.php:229
+msgid "De-serializing instances of %s is not allowed."
+msgstr "Десериализация экземпляров %s не допускается."
+
+#. translators: %s: Minimum WordPress version.
+#: includes/Requirements.php:99
+msgid "WordPress version %s or higher is required."
+msgstr "Требуется версия WordPress %s или выше."
+
+#: includes/Admin/Dashboard/AI_Status_Widget.php:99
+msgid "Enable a feature or experiment"
+msgstr "Включить функцию или эксперимент"
+
+#: includes/Admin/Dashboard/AI_Status_Widget.php:94
+msgid "Globally enable AI Features"
+msgstr "Глобально включить функции искусственного интеллекта"
+
+#: includes/Admin/Dashboard/AI_Status_Widget.php:107
+msgid "Complete these steps to get started with the AI plugin:"
+msgstr "Выполните следующие шаги, чтобы начать работу с плагином ИИ:"
+
+#: includes/Admin/Dashboard/Dashboard_Widgets.php:84
+msgid "AI Capabilities"
+msgstr "Возможности ИИ"
+
+#: includes/Abilities/Editorial_Updates/Editorial_Updates.php:60
+msgid "Optional surrounding content for context."
+msgstr "Необязательное окружающее содержимое для контекста."
+
+#. translators: %s: Minimum PHP version, %s: Current PHP version.
+#: includes/Requirements.php:90
+msgid "PHP version %1$s or higher is required. You are running PHP version %2$s."
+msgstr "Требуется версия PHP %1$s или выше. Вы используете версию PHP %2$s."
+
+#: includes/Requirements.php:118
+msgid "The plugin assets are not built. This is most likely because you downloaded the plugin from the GitHub repository without building the assets. Please run `nvm use && npm ci && npm run build` to build the assets."
+msgstr "Ресурсы плагина не созданы. Скорее всего, это связано с тем, что вы загрузили плагин из репозитория GitHub без создания ресурсов. Пожалуйста, запустите `nvm use && npm ci && npm run build` для создания ресурсов."
+
+#: includes/Requirements.php:122
+msgid "Your WordPress environment has AI functionality disabled. The AI plugin will not work until AI support is enabled."
+msgstr "В вашей среде WordPress отключены функции искусственного интеллекта. Плагин ИИ не будет работать, пока не будет включена поддержка ИИ."
+
+#: includes/Requirements.php:210
+msgid "AI plugin cannot run due to the following issues:"
+msgstr "Плагин ИИ не может работать из-за следующих проблем:"
+
+#: includes/Admin/Dashboard/AI_Capabilities_Widget.php:177
+msgid "Provider Capabilities"
+msgstr "Возможности поставщика"
+
+#: includes/Experiments/Alt_Text_Generation/Alt_Text_Generation.php:52
+msgid "Generates accessible alternative (alt) text for images using AI vision models, following common web accessibility guidance. Requires an AI connector that includes support for vision-based image analysis models."
+msgstr "Создает доступный альтернативный (замещающий) текст для изображений с использованием моделей искусственного интеллекта в соответствии с общими рекомендациями по обеспечению доступности в Интернете. Требуется подключение к ИИ, которое включает поддержку моделей анализа изображений на основе машинного зрения."
+
+#: includes/Experiments/Content_Classification/Content_Classification.php:90
+msgid "AI-powered suggestions for post tags and categories based on content analysis. Requires an AI connector that includes support for text generation models."
+msgstr "Предложения на основе искусственного интеллекта для меток и рубрик записей на основе анализа содержимого. Требуется подключение ИИ, которое включает поддержку моделей генерации текста."
+
+#: includes/Experiments/Excerpt_Generation/Excerpt_Generation.php:41
+msgid "Generates excerpt suggestions from content. Requires an AI connector that includes support for text generation models."
+msgstr "Генерирует выдержки из содержимого. Требуется подключение ИИ, которое включает поддержку моделей генерации текста."
+
+#: includes/Experiments/Meta_Description/Meta_Description.php:45
+msgid "Generates meta description suggestions and integrates those with various SEO plugins. Requires an AI connector that includes support for text generation models."
+msgstr "Генерирует предложения метаописаний и интегрирует их с различными плагинами SEO. Требуется подключение ИИ, которое включает поддержку моделей генерации текста."
+
+#: includes/Experiments/Summarization/Summarization.php:42
+msgid "Summarizes long-form content into digestible overviews. Requires an AI connector that includes support for text generation models."
+msgstr "Обобщает подробное содержимое в удобоваримые обзоры. Требуется подключение ИИ, которое включает поддержку моделей генерации текста."
+
+#: includes/Experiments/Title_Generation/Title_Generation.php:41
+msgid "Generates title suggestions from content. Requires an AI connector that includes support for text generation models."
+msgstr "Генерирует варианты названий на основе содержимого. Требуется подключение ИИ, которое включает поддержку моделей генерации текста."
+
+#: includes/Features/Image_Generation/Image_Generation.php:43
+msgid "Generate and edit images using AI. Requires an AI connector that includes support for image generation models."
+msgstr "Создавайте и редактируйте изображения с помощью ИИ. Требуется подключение ИИ, которое включает поддержку моделей создания изображений."
+
+#: includes/Abilities/Content_Resizing/Content_Resizing.php:169
+#: includes/Abilities/Editorial_Updates/Editorial_Updates.php:163
+msgid "You do not have permission to run AI refinements on this post."
+msgstr "У вас нет разрешения на внесение усовершенствований ИИ в эту запись."
+
+#: includes/Abilities/Editorial_Updates/Editorial_Updates.php:254
+msgid "Refinement generation failed. Please ensure you have a connected provider that supports text generation."
+msgstr "Не удалось создать уточнение. Убедитесь, что у вас есть подключение поставщика, которое поддерживает генерацию текста."
+
+#: includes/Abilities/Content_Classification/Content_Classification.php:66
+msgid "The suggestion strategy: existing_only or allow_new."
+msgstr "Стратегия предложения: Existing_only или Allow_new."
+
+#: includes/Abilities/Content_Classification/Content_Classification.php:73
+msgid "Maximum number of suggestions to generate."
+msgstr "Максимальное количество предложений для генерации."
+
+#: includes/Abilities/Content_Classification/Content_Classification.php:92
+msgid "Generated taxonomy term suggestions."
+msgstr "Сгенерированные предложения терминов таксономии."
+
+#: includes/Abilities/Content_Classification/Content_Classification.php:98
+msgid "The suggested term name."
+msgstr "Предлагаемое имя термина."
+
+#: includes/Abilities/Content_Classification/Content_Classification.php:102
+msgid "Confidence score between 0 and 1."
+msgstr "Оценка уверенности от 0 до 1."
+
+#: includes/Abilities/Content_Classification/Content_Classification.php:106
+msgid "Whether this is a new term or an existing one."
+msgstr "Будь то новый термин или существующий."
+
+#: includes/Abilities/Content_Classification/Content_Classification.php:110
+msgid "Parent term name for hierarchical taxonomies."
+msgstr "Имя родительского термина для иерархических таксономий."
+
+#. translators: %s: Taxonomy name.
+#: includes/Abilities/Content_Classification/Content_Classification.php:145
+msgid "Taxonomy \"%s\" does not exist."
+msgstr "Таксономии \"%s\" не существует."
+
+#: includes/Abilities/Content_Classification/Content_Classification.php:256
+msgid "You do not have permission to generate taxonomy suggestions."
+msgstr "У вас нет разрешения на создание предложений по таксономии."
+
+#: includes/Abilities/Content_Classification/Content_Classification.php:466
+msgid "Could not parse AI response as valid suggestions."
+msgstr "Не удалось проанализировать ответ ИИ как действительные предложения."
+
+#: includes/Abilities/Image/Alt_Text_Generation.php:81
+msgid "Structured metadata about how the image block is used, such as whether it is linked."
+msgstr "Структурированные метаданные о том, как используется блок изображения, например, связан ли он."
+
+#: includes/Abilities/Image/Alt_Text_Generation.php:102
+msgid "Whether the image was determined to be decorative."
+msgstr "Было ли изображение определено как декоративное."
+
+#: includes/Abilities/Image/Alt_Text_Generation.php:433
+msgid "Ensure the alt text you return matches the language of the content in the <additional-context> tag."
+msgstr "Убедитесь, что возвращаемый вами альтернативный текст соответствует языку содержимого тега <additional-context>."
+
+#. translators: %s: locale code, e.g. pl_PL
+#: includes/Abilities/Image/Alt_Text_Generation.php:439
+msgid "Ensure the alt text you return matches the language of this locale: %s."
+msgstr "Убедитесь, что возвращаемый вами альтернативный текст соответствует языку этой локали: %s."
+
+#: includes/Abilities/Meta_Description/Meta_Description.php:70
+msgid "Generated meta description suggestion."
+msgstr "Сгенерировано предложение метаописания."
+
+#: includes/Abilities/Meta_Description/Meta_Description.php:74
+msgid "The meta description suggestion."
+msgstr "Предложение мета-описания."
+
+#: includes/Abilities/Meta_Description/Meta_Description.php:78
+msgid "The meta description text."
+msgstr "Текст метаописания."
+
+#: includes/Abilities/Meta_Description/Meta_Description.php:82
+msgid "The character count of the description."
+msgstr "Количество символов описания."
+
+#: includes/Abilities/Meta_Description/Meta_Description.php:155
+#: includes/Abilities/Meta_Description/Meta_Description.php:279
+#: build-scripts/experiments/meta-description.js:1
+msgid "No meta description suggestion was generated."
+msgstr "Предложение метаописания не было создано."
+
+#: includes/Abilities/Meta_Description/Meta_Description.php:195
+msgid "You do not have permission to generate meta descriptions."
+msgstr "У вас нет разрешения на создание метаописаний."
+
+#: includes/Experiments/Abilities_Explorer/Ability_Handler.php:124
+msgid "Other"
+msgstr "Другой"
+
+#: includes/Experiments/Content_Classification/Content_Classification.php:208
+msgid "Taxonomy strategy"
+msgstr "Стратегия таксономии"
+
+#: includes/Experiments/Content_Classification/Content_Classification.php:224
+msgid "Maximum suggestions"
+msgstr "Максимум предложений"
+
+#: includes/Experiments/Meta_Description/Meta_Description.php:44
+msgid "Meta Description Generation"
+msgstr "Генерация мета-описания"
+
+#: includes/Settings/Settings_Page.php:178
+#: build/routes/ai-home/content.js:23744
+msgid "Other Features"
+msgstr "Другие возможности"
+
+#: includes/Settings/Settings_Page.php:179
+#: build/routes/ai-home/content.js:23745
+msgid "Additional AI-powered features."
+msgstr "Дополнительные возможности на базе искусственного интеллекта."
+
+#: includes/Experiments/Abilities_Explorer/Ability_Table.php:302
+msgid "All Categories"
+msgstr "Все рубрики"
+
+#: includes/Experiments/Content_Classification/Content_Classification.php:89
+msgid "Content Classification"
+msgstr "Классификация содержимого"
+
+#: includes/Experiments/Content_Classification/Content_Classification.php:214
+msgid "Only suggest existing terms"
+msgstr "Предлагать только существующие термины"
+
+#: includes/Experiments/Content_Classification/Content_Classification.php:218
+msgid "Suggest new terms based on context"
+msgstr "Предлагать новые термины в зависимости от контекста"
+
+#: includes/Settings/Settings_Page.php:102
+msgid "AI settings page render function not found. Run npm run build:routes to generate build assets."
+msgstr "Функция рендеринга страницы настроек ИИ не найдена. Запустите npm run build:routes для создания ресурсов сборки."
+
+#: includes/Admin/Dashboard/AI_Status_Widget.php:153
+#: build-scripts/admin/ai-request-logs.js:154
+#: build-scripts/experiments/alt-text-generation.js:1
+#: build-scripts/experiments/content-classification.js:1
+#: build-scripts/experiments/content-resizing.js:1
+#: build-scripts/experiments/editorial-notes.js:1
+#: build-scripts/experiments/editorial-updates.js:1
+#: build-scripts/experiments/excerpt-generation.js:1
+#: build-scripts/experiments/meta-description.js:1
+#: build-scripts/experiments/summarization.js:1
+#: build-scripts/experiments/title-generation.js:1
+#: build-scripts/features/image-generation.js:2
+#: build/routes/ai-home/content.js:24455
+msgid "Manage Connectors"
+msgstr "Управление подключениями"
+
+#: includes/Abilities/Content_Classification/Content_Classification.php:52
+msgid "Content to generate taxonomy suggestions for."
+msgstr "Содержимое для создания предложений по таксономии."
+
+#: includes/Abilities/Content_Classification/Content_Classification.php:61
+msgid "The taxonomy to generate suggestions for (e.g., post_tag, category)."
+msgstr "Таксономия, для которой нужно генерировать предложения (например, post_tag, category)."
+
+#: includes/Abilities/Content_Classification/Content_Classification.php:186
+msgid "Content is required to generate taxonomy suggestions."
+msgstr "Требуется содержимое для создания предложений по таксономии."
+
+#: includes/Abilities/Content_Classification/Content_Classification.php:244
+msgid "You do not have permission to generate taxonomy suggestions for this post."
+msgstr "У вас нет разрешения на создание предложений по таксономии для этой записи."
+
+#: includes/Abilities/Content_Classification/Content_Classification.php:411
+msgid "Term generation failed. Please ensure you have a connected provider that supports text generation."
+msgstr "Не удалось создать термин. Убедитесь, что у вас есть подключенный поставщик, который поддерживает генерацию текста."
+
+#: includes/Abilities/Excerpt_Generation/Excerpt_Generation.php:263
+msgid "Excerpt generation failed. Please ensure you have a connected provider that supports text generation."
+msgstr "Не удалось создать отрывок. Убедитесь, что у вас есть подключенный поставщик, который поддерживает генерацию текста."
+
+#: includes/Abilities/Image/Alt_Text_Generation.php:98
+msgid "Generated alternative text for the image; may be empty when alt=\"\" is correct."
+msgstr "Сгенерирован альтернативный текст для изображения; может быть пустым, если alt=\"\" правильный."
+
+#: includes/Abilities/Image/Alt_Text_Generation.php:415
+msgid "Alt text generation failed. Please ensure you have a connected provider that supports both text generation and vision capabilities."
+msgstr "Не удалось создать замещающий текст. Убедитесь, что у вас есть подключенный поставщик, который поддерживает как генерацию текста, так и возможности машинного зрения."
+
+#: includes/Abilities/Image/Generate_Image.php:278
+msgid "Image generation failed. Please ensure you have a connected provider that supports image generation."
+msgstr "Не удалось создать изображение. Убедитесь, что у вас есть подключенный поставщик, который поддерживает создание изображений."
+
+#: includes/Abilities/Image/Generate_Image.php:281
+msgid "Image refinement failed. Please ensure you have a connected provider that supports image refinement, not just image generation."
+msgstr "Улучшение изображения не удалось. Убедитесь, что у вас есть подключенный поставщик, который поддерживает улучшение изображений, а не только их создание."
+
+#: includes/Abilities/Meta_Description/Meta_Description.php:48
+msgid "Post content to generate a meta description for."
+msgstr "Содержимое записи для которой нужно создать метаописание."
+
+#: includes/Abilities/Meta_Description/Meta_Description.php:52
+msgid "The post title, used to avoid duplication in the generated description."
+msgstr "Название записи, используемое во избежание дублирования в сгенерированном описании."
+
+#: includes/Abilities/Image/Generate_Image_Prompt.php:279
+msgid "Image prompt generation failed. Please ensure you have a connected provider that supports text generation."
+msgstr "Не удалось создать подсказку изображения. Убедитесь, что у вас есть подключенный поставщик, который поддерживает генерацию текста."
+
+#: includes/Abilities/Meta_Description/Meta_Description.php:56
+msgid "The post ID to generate a meta description for. If provided without content, the post content will be used."
+msgstr "ID записи, для которой нужно создать метаописание. Если содержимое не предоставлено, то будет использовано содержимое записи."
+
+#: includes/Abilities/Meta_Description/Meta_Description.php:143
+msgid "Content is required to generate a meta description."
+msgstr "Требуется содержимое для создания метаописания."
+
+#: includes/Abilities/Meta_Description/Meta_Description.php:184
+msgid "You do not have permission to generate meta descriptions for this post."
+msgstr "У вас нет разрешения на создание метаописаний для этой записи."
+
+#: includes/Abilities/Meta_Description/Meta_Description.php:317
+msgid "Meta description generation failed. Please ensure you have a connected provider that supports text generation."
+msgstr "Не удалось создать метаописание. Убедитесь, что у вас есть подключенный поставщик, который поддерживает генерацию текста."
+
+#: includes/Abilities/Editorial_Notes/Editorial_Notes.php:381
+msgid "Editorial notes generation failed. Please ensure you have a connected provider that supports text generation."
+msgstr "Не удалось создать редакционные примечания. Убедитесь, что у вас есть подключенный поставщик, который поддерживает генерацию текста."
+
+#: includes/Abilities/Summarization/Summarization.php:281
+msgid "Summarization failed. Please ensure you have a connected provider that supports text generation."
+msgstr "Обобщение не удалось. Убедитесь, что у вас есть подключенный поставщик, который поддерживает генерацию текста."
+
+#: includes/Abilities/Title_Generation/Title_Generation.php:270
+msgid "Title generation failed. Please ensure you have a connected provider that supports text generation."
+msgstr "Не удалось создать заголовок. Убедитесь, что у вас есть подключенный поставщик, который поддерживает генерацию текста."
+
+#. Plugin Name of the plugin
+#: ai.php includes/Logging/Logging_Http_Transporter.php:311
+#: includes/Main.php:196 includes/Settings/Settings_Page.php:68
+#: includes/Settings/Settings_Page.php:69 build/routes/ai-home/content.js:24374
+msgid "AI"
+msgstr "ИИ"
+
+#: includes/Abilities/Image/Generate_Image.php:57
+msgid "Optional base64-encoded image to use as a reference image for edits."
+msgstr "Необязательное изображение в кодировке Base64, которое можно использовать в качестве эталонного изображения для редактирования."
+
+#: includes/Abilities/Image/Generate_Image.php:273
+msgid "The reference image is not valid base64-encoded data."
+msgstr "Эталонное изображение не является допустимыми данными в кодировке Base64."
+
+#: includes/Abstracts/Abstract_Feature.php:100
+msgid "Invalid Feature id returned by ::get_id()."
+msgstr "Неверный идентификатор функции, возвращенный ::get_id()."
+
+#: includes/Abstracts/Abstract_Feature.php:107
+msgid "Feature label is required in load_metadata()."
+msgstr "Метка функции требуется в load_metadata()."
+
+#: includes/Abstracts/Abstract_Feature.php:113
+msgid "Feature description is required in load_metadata()."
+msgstr "Описание функции требуется в load_metadata()."
+
+#: includes/Main.php:197
+msgid "Various AI features and experiments."
+msgstr "Различные функции и эксперименты ИИ."
+
+#: includes/Experiments/Alt_Text_Generation/Alt_Text_Generation.php:217
+#: includes/Experiments/Alt_Text_Generation/Alt_Text_Generation.php:342
+msgid "Alt Text"
+msgstr "Альтернативный текст"
+
+#: includes/Features/Image_Generation/Image_Generation.php:42
+msgid "Image Generation and Editing"
+msgstr "Создание и редактирование изображений"
+
+#: includes/Deprecated.php:42 includes/Deprecated.php:61
+#: includes/Deprecated.php:80 includes/Deprecated.php:99
+#: includes/Deprecated.php:118 includes/Deprecated.php:137
+#: includes/Deprecated.php:156
+msgid "This filter will be removed in v1.0"
+msgstr "Этот фильтр будет удален в версии 1.0"
+
+#: includes/Deprecated.php:174 includes/Deprecated.php:192
+msgid "This action will be removed in v1.0"
+msgstr "Это действие будет удалено в версии 1.0"
+
+#: includes/Features/Loader.php:127
+msgid "Attempted to register invalid feature. Default features must be class-strings."
+msgstr "Попытка зарегистрировать недействительную возможность. Возможности по умолчанию должны быть строками классов."
+
+#: includes/Features/Loader.php:136
+msgid "Attempted to register invalid feature. All features must implement the Feature interface."
+msgstr "Попытка зарегистрировать недействительную возможность. Все возможности должны реализовывать интерфейс Feature."
+
+#: includes/Abstracts/Abstract_Feature.php:187
+msgid "This will be removed in v1.0"
+msgstr "Это будет удалено в версии 1.0"
+
+#. translators: 1. The version the upgrade failed on, 2. The error message.
+#: includes/Admin/Upgrades.php:131
+msgid "WordPress AI failed to upgrade to %1$s. Migration version %2$s failed with the following error: %3$s. Please deactivate and reactivate the plugin to try again."
+msgstr "WordPress ИИ не удалось обновить до %1$s. Миграция версии %2$s завершилась неудачно из-за следующей ошибки: %3$s. Пожалуйста, деактивируйте и повторно активируйте плагин, чтобы повторить попытку."
+
+#: includes/Abilities/Title_Generation/Title_Generation.php:52
+msgid "Additional context to use when generating title suggestions. This can either be a string of additional context or can be a post ID that will then be used to get context from that post (if it exists). If no content is provided but a valid post ID is used here, the content from that post will be used."
+msgstr "Дополнительный контекст, который можно использовать при создании предложений по заголовку. Это может быть либо строка дополнительного контекста, либо ID записи, который затем будет использоваться для получения контекста из неё (если она существует). Если содержимое не предоставлено, но используется действительный ID записи, будет использоваться содержимое этой записи."
+
+#: includes/Admin/Dashboard/AI_Status_Widget.php:139 includes/Main.php:166
+msgid "Connectors"
+msgstr "Подключения"
+
+#: includes/Abilities/Editorial_Notes/Editorial_Notes.php:66
+#: includes/Abilities/Editorial_Updates/Editorial_Updates.php:45
+msgid "The block type, e.g. core/paragraph, core/heading."
+msgstr "Тип блока, например.ядро/абзац, ядро/заголовок."
+
+#: includes/Abilities/Editorial_Notes/Editorial_Notes.php:71
+msgid "The plain-text content of the block to review."
+msgstr "Простое текстовое содержимое блока для просмотра."
+
+#: includes/Abilities/Editorial_Notes/Editorial_Notes.php:88
+msgid "Existing Note texts for this block from prior review runs, used to avoid repeating suggestions."
+msgstr "Существующие тексты примечаний для этого блока из предыдущих проверок, используемые во избежание повторения предложений."
+
+#: includes/Abilities/Editorial_Notes/Editorial_Notes.php:96
+msgid "Review types to perform."
+msgstr "Просмотрите типы действий."
+
+#: includes/Abilities/Editorial_Notes/Editorial_Notes.php:116
+msgid "Review suggestions for the block."
+msgstr "Просмотрите предложения по блоку."
+
+#: includes/Abilities/Editorial_Notes/Editorial_Notes.php:126
+msgid "The suggestion text."
+msgstr "Текст предложения."
+
+#: includes/Abilities/Editorial_Notes/Editorial_Notes.php:235
+msgid "You do not have permission to run AI reviews."
+msgstr "У вас нет разрешения на проведение проверок ИИ."
+
+#: includes/Experiments/Abilities_Explorer/Abilities_Explorer.php:91
+#: build-scripts/experiments/meta-description.js:3
+msgid "Copied!"
+msgstr "Скопировано!"
+
+#: includes/Experiments/Abilities_Explorer/Ability_Handler.php:164
+#: build-scripts/experiments/connector-approval.js:1
+msgid "Plugin"
+msgstr "Плагин"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:500
+msgid "Overview"
+msgstr "Обзор"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:526
+msgid "Testing"
+msgstr "Тестирование"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:531
+msgid "Edit the pre-filled Input Data if the ability accepts JSON parameters."
+msgstr "Отредактируйте предварительно заполненные входные данные, если возможность принимает параметры JSON."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:532
+msgid "Use \"Validate Input\" to check your JSON against the schema."
+msgstr "Используйте «Проверить ввод», чтобы проверить JSON на соответствие схеме."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:539
+msgid "For more information:"
+msgstr "Для получения дополнительной информации:"
+
+#: includes/Features/Image_Generation/Image_Generation.php:69
+#: includes/Features/Image_Generation/Image_Generation.php:70
+#: includes/Features/Image_Generation/Image_Generation.php:84
+#: includes/Features/Image_Generation/Image_Generation.php:106
+#: build-scripts/features/image-generation.js:9
+msgid "Generate Image"
+msgstr "Создать изображение"
+
+#: includes/Experiments/Editorial_Notes/Editorial_Notes.php:112
+msgid "WordPress AI"
+msgstr "WordPress ИИ"
+
+#: includes/Settings/Settings_Page.php:168
+msgid "Editor Experiments"
+msgstr "Эксперименты с редактором"
+
+#: includes/Settings/Settings_Page.php:173
+msgid "Admin Experiments"
+msgstr "Административные эксперименты"
+
+#: includes/Settings/Settings_Page.php:174
+msgid "AI-powered experiments for the WordPress admin area, including exploration and testing tools."
+msgstr "Эксперименты на базе искусственного интеллекта для административной области WordPress, включая инструменты исследования и тестирования."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:540
+msgid "Abilities API Documentation"
+msgstr "Документация по API возможностей"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:512
+msgid "Providers"
+msgstr "Поставщики"
+
+#: includes/Settings/Settings_Page.php:169
+msgid "AI-powered experiments for the block editor, including content generation and enhancement tools."
+msgstr "Эксперименты на базе искусственного интеллекта для редактора блоков, включая инструменты создания и улучшения содержимого."
+
+#: includes/Abilities/Editorial_Notes/Editorial_Notes.php:122
+msgid "The review type."
+msgstr "Тип проверки."
+
+#: includes/Abilities/Editorial_Notes/Editorial_Notes.php:159
+msgid "Block content is required to perform a review."
+msgstr "Содержимое блока необходимо для выполнения уточнения."
+
+#: includes/Abilities/Editorial_Notes/Editorial_Notes.php:215
+msgid "You do not have permission to run AI reviews on this post."
+msgstr "У вас нет разрешения на выполнение проверок ИИ для этогй записи."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:502
+msgid "Abilities are a standardized way for WordPress core, plugins, and themes to expose discrete units of functionality. Each ability has a name, optional input/output schemas, and can be invoked programmatically."
+msgstr "Возможности — это стандартизированный способ для ядра WordPress, плагинов и тем предоставлять отдельные единицы функциональности. Каждая возможность имеет имя, дополнительные схемы ввода/вывода и может быть вызвана программно."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:503
+msgid "The Abilities Explorer lets you browse every registered ability, inspect its schemas, and test it with custom input right from the admin."
+msgstr "Обозреватель возможностей позволяет просматривать каждую зарегистрированную возможность, проверять ее схемы и тестировать ее с помощью пользовательских данных прямо от администратора."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:514
+msgid "Every ability is associated with a provider that indicates where it comes from:"
+msgstr "Каждая возможность связана с провайдером, который указывает, откуда она берется:"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:528
+msgid "You can test any ability directly from this screen:"
+msgstr "Вы можете проверить любую возможность прямо с этого экрана:"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:530
+msgid "Click \"Test\" next to an ability in the list."
+msgstr "Нажмите «Проверить» рядом со возможностью в списке."
+
+#: includes/Abilities/Editorial_Notes/Editorial_Notes.php:81
+msgid "ID of the post being reviewed."
+msgstr "ID проверяемой записи."
+
+#: includes/Abilities/Editorial_Notes/Editorial_Notes.php:76
+msgid "Surrounding content to improve review relevance."
+msgstr "Окружающий содержимое для повышения релевантности проверки."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:533
+msgid "Click \"Invoke Ability\" to execute it and see the result."
+msgstr "Нажмите «Вызвать возможность», чтобы выполнить ее и увидеть результат."
+
+#: includes/Features/Image_Generation/Image_Generation.php:171
+msgid "Image Prompt Generation"
+msgstr "Создание подсказки изображения"
+
+#: includes/Experiments/Alt_Text_Generation/Alt_Text_Generation.php:257
+#: build-scripts/experiments/alt-text-generation-media-editor.js:1
+#: build-scripts/experiments/alt-text-generation.js:1
+msgid "Generate Alt Text"
+msgstr "Создать замещающий текст"
+
+#: includes/Abilities/Image/Alt_Text_Generation.php:67
+msgid "The attachment ID of the image to generate alt text for."
+msgstr "Идентификатор вложения изображения, для которого создается замещающий текст."
+
+#: includes/Abilities/Image/Alt_Text_Generation.php:201
+#: includes/Abilities/Image/Alt_Text_Generation.php:308
+msgid "Could not read the downloaded image file."
+msgstr "Не удалось прочитать загруженный файл изображения."
+
+#: includes/Abilities/Image/Alt_Text_Generation.php:210
+msgid "Either attachment_id or image_url must be provided."
+msgstr "Необходимо указать Attachment_id или image_url."
+
+#. translators: %d: Attachment ID.
+#: includes/Abilities/Image/Alt_Text_Generation.php:260
+#: includes/Abilities/Image/Alt_Text_Generation.php:567
+msgid "Attachment with ID %d not found."
+msgstr "Вложение с идентификатором %d не найдено."
+
+#: includes/Abilities/Image/Alt_Text_Generation.php:268
+msgid "The specified attachment is not an image."
+msgstr "Указанное вложение не является изображением."
+
+#: includes/Abilities/Image/Alt_Text_Generation.php:291
+msgid "Could not retrieve image URL from attachment."
+msgstr "Не удалось получить URL-адрес изображения из вложения."
+
+#: includes/Abilities/Image/Alt_Text_Generation.php:429
+msgid "Generate alt text for this image."
+msgstr "Создайте альтернативный текст для этого изображения."
+
+#: includes/Abilities/Image/Alt_Text_Generation.php:575
+msgid "You do not have permission to edit this attachment."
+msgstr "У вас нет разрешения на редактирование этого вложения."
+
+#: includes/Abilities/Image/Alt_Text_Generation.php:582
+msgid "You do not have permission to generate alt text."
+msgstr "У вас нет разрешения на создание замещающего текста."
+
+#: includes/Abilities/Image/Generate_Image.php:75
+msgid "Generated image data."
+msgstr "Сгенерированные данные изображения."
+
+#: includes/Abilities/Image/Generate_Image.php:101
+msgid "Information about the model that generated the image."
+msgstr "Информация о модели, сгенерировавшей изображение."
+
+#: includes/Abilities/Image/Generate_Image.php:105
+msgid "The model ID."
+msgstr "Идентификатор модели."
+
+#: includes/Abilities/Image/Generate_Image.php:109
+msgid "The model name."
+msgstr "Название модели."
+
+#: includes/Abilities/Image/Generate_Image_Prompt.php:57
+msgid "Any additional style instructions to apply to the generated image."
+msgstr "Любые дополнительные инструкции по стилю, которые можно применить к сгенерированному изображению."
+
+#: includes/Abilities/Image/Generate_Image_Prompt.php:72
+msgid "The image generation prompt."
+msgstr "Запрос на создание изображения."
+
+#: includes/Abilities/Image/Generate_Image_Prompt.php:138
+msgid "No prompt was generated."
+msgstr "Подсказка не была создана."
+
+#: includes/Abilities/Image/Generate_Image_Prompt.php:190
+msgid "You do not have permission to generate image prompts."
+msgstr "У вас нет разрешения на создание подсказок с изображениями."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:65
+msgid "Optional meta data to save with the image."
+msgstr "Дополнительные метаданные для сохранения вместе с изображением."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:72
+msgid "The key of the meta data."
+msgstr "Ключ метаданных."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:77
+msgid "The value of the meta data."
+msgstr "Значение метаданных."
+
+#: includes/Admin/Dashboard/AI_Status_Widget.php:177
+msgid "Experiments"
+msgstr "Эксперименты"
+
+#: includes/Experiments/Alt_Text_Generation/Alt_Text_Generation.php:51
+msgid "Alt Text Generation"
+msgstr "Генерация альтернативного текста"
+
+#: includes/Experiments/Alt_Text_Generation/Alt_Text_Generation.php:231
+#: includes/Experiments/Alt_Text_Generation/Alt_Text_Generation.php:339
+#: build-scripts/experiments/alt-text-generation-media.js:1
+#: build-scripts/experiments/content-resizing.js:5
+#: build-scripts/experiments/meta-description.js:3
+#: build-scripts/experiments/title-generation.js:1
+msgid "Regenerate"
+msgstr "Регенерировать"
+
+#: includes/Connector_Approval/Admin_Notice.php:173
+#: build-scripts/experiments/alt-text-generation.js:1
+#: build-scripts/experiments/connector-approval.js:1
+#: build/routes/ai-home/content.js:13006
+msgid "Dismiss"
+msgstr "Скрыть"
+
+#: includes/Features/Image_Generation/Image_Generation.php:172
+msgid "Generates a prompt from post content that can be used to generate an image"
+msgstr "Генерирует приглашение из содержимого записи, которое можно использовать для создания изображения."
+
+#: includes/Abilities/Image/Generate_Image.php:87
+msgid "The provider ID."
+msgstr "Идентификатор поставщика."
+
+#: includes/Abilities/Image/Generate_Image.php:91
+msgid "The provider name."
+msgstr "Имя поставщика."
+
+#: includes/Abilities/Image/Generate_Image.php:95
+msgid "The provider type."
+msgstr "Тип поставщика."
+
+#: includes/Abilities/Image/Generate_Image_Prompt.php:47
+msgid "The content to use as inspiration for the generated image."
+msgstr "Содержимое, которое будет использоваться в качестве вдохновения для создаваемого изображения."
+
+#: includes/Abilities/Image/Generate_Image_Prompt.php:52
+msgid "Any additional context to help generate the prompt. This can either be a string of additional context or can be a post ID that will then be used to get context from that post (if it exists)."
+msgstr "Любой дополнительный контекст, помогающий создать подсказку. Это может быть либо строка дополнительного контекста, либо идентификатор записи, который затем будет использоваться для получения контекста из неё (если существует)."
+
+#: includes/Abilities/Image/Generate_Image_Prompt.php:122
+msgid "Content is required to generate a prompt."
+msgstr "Для создания подсказки необходимо содержимое."
+
+#: includes/Abilities/Image/Alt_Text_Generation.php:72
+msgid "URL or data URI of the image to generate alt text for. Used if attachment_id is not provided."
+msgstr "URL-адрес или URI данных изображения, для которого создается замещающий текст. Используется, если attachment_id не указан."
+
+#: includes/Abilities/Image/Alt_Text_Generation.php:77
+msgid "Optional context about the image or surrounding content to improve alt text relevance."
+msgstr "Дополнительный контекст изображения или окружающего содержимого для улучшения релевантности замещающего текста."
+
+#: includes/Abilities/Image/Generate_Image.php:83
+msgid "Information about the provider that generated the image."
+msgstr "Информация о поставщике, сгенерировавшем изображение."
+
+#: includes/Abilities/Excerpt_Generation/Excerpt_Generation.php:183
+msgid "You do not have permission to generate excerpts."
+msgstr "У вас нет разрешения на создание выдержек."
+
+#: includes/Abilities/Image/Generate_Image.php:52
+msgid "Prompt used to generate an image."
+msgstr "Подсказка, используемая для создания изображения."
+
+#: includes/Abilities/Image/Generate_Image.php:79
+msgid "The base64 encoded image data."
+msgstr "Данные изображения в кодировке Base64."
+
+#: includes/Abilities/Image/Generate_Image.php:139
+msgid "No image was generated."
+msgstr "Изображение не было создано."
+
+#: includes/Abilities/Image/Generate_Image.php:159
+msgid "You do not have permission to generate images."
+msgstr "У вас нет разрешения на создание изображений."
+
+#: includes/Abilities/Image/Generate_Image.php:216
+#: includes/Abilities/Image/Generate_Image.php:231
+msgid "No image data was generated."
+msgstr "Данные изображения не были созданы."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:36
+msgid "The base64 encoded image data to import into the media library."
+msgstr "Данные изображения в кодировке Base64 для импорта в медиатеку."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:41
+msgid "The filename of the image."
+msgstr "Имя файла изображения."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:46
+msgid "The title of the image."
+msgstr "Название изображения."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:51
+msgid "The description of the image."
+msgstr "Описание изображения."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:56
+msgid "The alt text of the image."
+msgstr "Альтернативный текст изображения."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:61
+msgid "The MIME type of the image."
+msgstr "MIME-тип изображения."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:100
+msgid "Imported image data."
+msgstr "Импортированные данные изображения."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:104
+msgid "Attachment ID."
+msgstr "Идентификатор вложения."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:108
+msgid "Attachment URL."
+msgstr "URL-адрес вложения."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:112
+msgid "Attachment filename."
+msgstr "Имя файла вложения."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:116
+msgid "Attachment title."
+msgstr "Название вложения."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:120
+msgid "Attachment description."
+msgstr "Описание вложения."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:124
+msgid "Attachment alt text."
+msgstr "Альтернативный текст вложения."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:157
+msgid "The data is not a valid base64 encoded string."
+msgstr "Данные не являются допустимой строкой в ​​кодировке Base64."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:165
+msgid "The data is not a valid image."
+msgstr "Данные не являются допустимым изображением."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:175
+msgid "No base64 data found in the provided input."
+msgstr "Во входных данных не найдены данные base64."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:217
+msgid "You do not have permission to import images."
+msgstr "У вас нет разрешения на импорт изображений."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:261
+msgid "Failed to decode base64 image data."
+msgstr "Не удалось декодировать данные изображения в формате Base64."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:275
+msgid "Failed to write image data to temporary file."
+msgstr "Не удалось записать данные изображения во временный файл."
+
+#: includes/Abilities/Image/Import_Base64_Image.php:337
+msgid "Failed to retrieve attachment data."
+msgstr "Не удалось получить данные вложения."
+
+#: includes/Abilities/Summarization/Summarization.php:67
+msgid "The length of the summary."
+msgstr "Длина резюме."
+
+#: includes/Abilities/Summarization/Summarization.php:147
+msgid "No summary was generated."
+msgstr "Сводка не была создана."
+
+#: includes/Experiments/Abilities_Explorer/Abilities_Explorer.php:88
+#: build-scripts/admin/ai-request-logs.js:2
+msgid "Error"
+msgstr "Ошибка"
+
+#: includes/Experiments/Abilities_Explorer/Abilities_Explorer.php:89
+msgid "Invalid JSON input"
+msgstr "Неверный ввод JSON"
+
+#: includes/Experiments/Abilities_Explorer/Abilities_Explorer.php:92
+msgid "Failed to copy"
+msgstr "Не удалось скопировать"
+
+#: includes/Experiments/Abilities_Explorer/Ability_Table.php:63
+msgid "Name"
+msgstr "Имя"
+
+#: includes/Experiments/Abilities_Explorer/Ability_Table.php:65
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:201
+#: build-scripts/admin/ai-request-logs.js:2
+#: build/routes/ai-home/content.js:23501 build/routes/ai-home/content.js:23546
+msgid "Provider"
+msgstr "Поставщик"
+
+#: includes/Experiments/Abilities_Explorer/Ability_Table.php:66
+#: build-scripts/admin/ai-request-logs.js:4
+#: build-scripts/admin/ai-request-logs.js:16
+#: build-scripts/admin/ai-request-logs.js:22
+#: build-scripts/experiments/connector-approval.js:1
+msgid "Actions"
+msgstr "Действия"
+
+#: includes/Experiments/Abilities_Explorer/Ability_Table.php:277
+msgid "Test"
+msgstr "Тест"
+
+#: includes/Admin/Dashboard/AI_Capabilities_Widget.php:99
+#: includes/Experiments/Abilities_Explorer/Ability_Table.php:297
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:119
+msgid "Plugins"
+msgstr "Плагины"
+
+#: includes/Admin/Dashboard/AI_Capabilities_Widget.php:103
+#: includes/Experiments/Abilities_Explorer/Ability_Handler.php:165
+#: includes/Experiments/Abilities_Explorer/Ability_Table.php:298
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:124
+#: build-scripts/experiments/connector-approval.js:1
+msgid "Theme"
+msgstr "Тема"
+
+#: includes/Experiments/Abilities_Explorer/Ability_Table.php:308
+msgid "Filter"
+msgstr "Фильтр"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:68
+#: includes/Experiments/Connector_Approval/Admin_Page.php:120
+msgid "You do not have sufficient permissions to access this page."
+msgstr "У вас недостаточно прав для доступа к этой странице."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:143
+msgid "Search Abilities"
+msgstr "Возможности поиска"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:192
+msgid "Description"
+msgstr "Описание"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:198
+msgid "Details"
+msgstr "Подробности"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:209
+msgid "Input Schema"
+msgstr "Входная схема"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:211
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:221
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:230
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:339
+msgid "Copy"
+msgstr "Копировать"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:219
+msgid "Output Schema"
+msgstr "Выходная схема"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:228
+msgid "Raw Data"
+msgstr "Необработанные данные"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:275
+msgid "View Details"
+msgstr "Посмотреть детали"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:286
+msgid "Input Data"
+msgstr "Входные данные"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:290
+msgid "No Input Required"
+msgstr "Ввод не требуется"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:302
+msgid "How to test:"
+msgstr "Как протестировать:"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:307
+msgid "View the results below"
+msgstr "Посмотрите результаты ниже"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:323
+msgid "Clear Result"
+msgstr "Очистить результат"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:331
+msgid "Result"
+msgstr "Результат"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:337
+msgid "Input Schema Reference"
+msgstr "Справочник по входной схеме"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:423
+msgid "Insufficient permissions."
+msgstr "Недостаточно разрешений."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:458
+msgid "Input validation failed."
+msgstr "Проверка ввода не удалась."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:478
+msgid "Unknown error occurred."
+msgstr "Произошла неизвестная ошибка."
+
+#: includes/Experiments/Excerpt_Generation/Excerpt_Generation.php:40
+msgid "Excerpt Generation"
+msgstr "Генерация отрывков"
+
+#: includes/Admin/Dashboard/AI_Capabilities_Widget.php:209
+msgid "Image Generation"
+msgstr "Генерация изображений"
+
+#: includes/Features/Image_Generation/Image_Generation.php:162
+msgid "Base64 Image Import"
+msgstr "Импорт изображений Base64"
+
+#: includes/Abilities/Excerpt_Generation/Excerpt_Generation.php:66
+msgid "Generated excerpt."
+msgstr "Сгенерированный отрывок."
+
+#: includes/Abilities/Excerpt_Generation/Excerpt_Generation.php:131
+msgid "No excerpt suggestion was generated."
+msgstr "Никаких предложений по выдержке создано не было."
+
+#: includes/Features/Image_Generation/Image_Generation.php:163
+msgid "Imports a base64 encoded image into the media library"
+msgstr "Импортирует изображение в кодировке Base64 в медиатеку"
+
+#: includes/Admin/Dashboard/AI_Capabilities_Widget.php:113
+#: includes/Experiments/Abilities_Explorer/Abilities_Explorer.php:45
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:46
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:47
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:75
+msgid "Abilities Explorer"
+msgstr "Обзор возможностей"
+
+#: includes/Abilities/Summarization/Summarization.php:81
+msgid "The summary of the content."
+msgstr "Обобщение содержимого."
+
+#: includes/Abilities/Summarization/Summarization.php:131
+msgid "Content is required to generate a summary."
+msgstr "Требуется содержимое для создания резюме."
+
+#: includes/Experiments/Abilities_Explorer/Abilities_Explorer.php:87
+msgid "Success!"
+msgstr "Успешно!"
+
+#: includes/Experiments/Summarization/Summarization.php:41
+msgid "Content Summarization"
+msgstr "Обобщение содержимого"
+
+#: includes/Experiments/Abilities_Explorer/Ability_Table.php:64
+msgid "Slug"
+msgstr "Ярлык"
+
+#: includes/Experiments/Abilities_Explorer/Ability_Table.php:275
+msgid "View"
+msgstr "Представление"
+
+#: includes/Abilities/Excerpt_Generation/Excerpt_Generation.php:163
+#: includes/Abilities/Image/Generate_Image_Prompt.php:170
+msgid "You do not have permission to generate excerpts for this post."
+msgstr "У вас нет разрешения на создание выдержек для этой записи."
+
+#: includes/Abilities/Summarization/Summarization.php:56
+msgid "Content to summarize."
+msgstr "Содержимое для обобщения."
+
+#: includes/Abilities/Summarization/Summarization.php:179
+msgid "You do not have permission to summarize this post."
+msgstr "У вас нет разрешения обобщать эту запись."
+
+#: includes/Abilities/Summarization/Summarization.php:199
+msgid "You do not have permission to summarize content."
+msgstr "У вас нет разрешения на обобщение содержимого."
+
+#: includes/Experiments/Abilities_Explorer/Abilities_Explorer.php:46
+msgid "Discover, inspect, test, and document all abilities registered via the WordPress Abilities API."
+msgstr "Обнаруживайте, проверяйте, тестируйте и документируйте все возможности, зарегистрированные через API возможностей WordPress."
+
+#: includes/Experiments/Abilities_Explorer/Abilities_Explorer.php:86
+msgid "Invoking ability..."
+msgstr "Вызов возможности..."
+
+#: includes/Experiments/Abilities_Explorer/Abilities_Explorer.php:90
+msgid "Are you sure you want to invoke this ability?"
+msgstr "Вы уверены, что хотите активировать эту возможность?"
+
+#: includes/Admin/Dashboard/AI_Capabilities_Widget.php:91
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:109
+msgid "Total Abilities"
+msgstr "Все возможности"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:159
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:247
+msgid "No ability specified."
+msgstr "Возможность не указана."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:166
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:254
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:446
+msgid "Ability not found."
+msgstr "Возможность не найдена."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:184
+msgid "Test Ability"
+msgstr "Проверка возможностей"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:278
+msgid "Test Ability:"
+msgstr "Тест возможности:"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:291
+msgid "This ability does not accept any input parameters. Simply click \"Invoke Ability\" to execute it."
+msgstr "Эта возможность не принимает никаких входных параметров. Просто нажмите «Вызвать возможность», чтобы выполнить ее."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:297
+msgid "Edit the JSON input below to test the ability. The input will be validated against the input schema if available."
+msgstr "Отредактируйте входные данные JSON ниже, чтобы проверить эту возможность. Входные данные будут проверены на соответствие входной схеме, если она доступна."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:317
+msgid "Invoke Ability"
+msgstr "Вызов возможности"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:320
+msgid "Validate Input"
+msgstr "Проверить ввод"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:435
+msgid "Ability slug is required."
+msgstr "Требуется способность для ярлыков."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:471
+msgid "Ability invoked successfully."
+msgstr "Возможность успешно использована."
+
+#: includes/Abilities/Excerpt_Generation/Excerpt_Generation.php:47
+msgid "Content to generate an excerpt suggestion for."
+msgstr "Содержимое для создания предложений по выдержке."
+
+#: includes/Experiments/Abilities_Explorer/Ability_Table.php:295
+msgid "All Providers"
+msgstr "Все поставщики"
+
+#: includes/Admin/Dashboard/AI_Capabilities_Widget.php:95
+#: includes/Experiments/Abilities_Explorer/Ability_Handler.php:163
+#: includes/Experiments/Abilities_Explorer/Ability_Table.php:296
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:114
+msgid "Core"
+msgstr "Ядро"
+
+#: includes/Abilities/Summarization/Summarization.php:61
+msgid "Additional context to use when summarizing the content. This can either be a string of additional context or can be a post ID that will then be used to get context from that post (if it exists). If no content is provided but a valid post ID is used here, the content from that post will be used."
+msgstr "Дополнительный контекст, который можно использовать при обобщении содержимого. Это может быть либо строка дополнительного контекста, либо ID записи, который затем будет использоваться для получения контекста из этой записи (если она существует). Если содержимое не предоставлено, но здесь используется действительный ID записи, будет использоваться её содержимое."
+
+#: includes/Abilities/Excerpt_Generation/Excerpt_Generation.php:52
+msgid "Additional context to use when generating an excerpt suggestion for the content. This can either be a string of additional context or can be a post ID that will then be used to get context from that post (if it exists). If no content is provided but a valid post ID is used here, the content from that post will be used."
+msgstr "Дополнительный контекст, который можно использовать при создании предложения по отрывку содержимого. Это может быть либо строка дополнительного контекста, либо ID записи, который затем будет использоваться для получения контекста из этой записи (если она существует). Если содержимое не предоставлено, но здесь используется действительный ID записи, будет использоваться её содержимое."
+
+#: includes/Abilities/Excerpt_Generation/Excerpt_Generation.php:115
+msgid "Content is required to generate an excerpt suggestion."
+msgstr "Требуется содержимое для создания выдержки."
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:304
+msgid "Edit the JSON input below with your test data"
+msgstr "Отредактируйте входные данные JSON ниже, используя свои тестовые данные"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:305
+msgid "Click \"Validate Input\" to check your JSON is correct"
+msgstr "Нажмите «Проверить ввод», чтобы проверить правильность JSON"
+
+#: includes/Experiments/Abilities_Explorer/Admin_Page.php:306
+msgid "Click \"Invoke Ability\" to execute the ability with your input"
+msgstr "Нажмите «Вызвать возможность», чтобы применить возможность для вашего ввода"
+
+#. Description of the plugin
+#: ai.php
+msgid "AI features, experiments and capabilities for WordPress."
+msgstr "Функции, эксперименты и возможности искусственного интеллекта для WordPress."
+
+#. Author of the plugin
+#: ai.php
+msgid "WordPress.org Contributors"
+msgstr "Участники WordPress.org"
+
+#: includes/Abilities/Title_Generation/Title_Generation.php:136
+#: build-scripts/experiments/title-generation.js:1
+msgid "No title suggestion was generated."
+msgstr "Предложение названия не было создано."
+
+#: includes/Abilities/Title_Generation/Title_Generation.php:190
+msgid "You do not have permission to generate titles."
+msgstr "У вас нет разрешения на создание заголовков."
+
+#: includes/Abilities/Utilities/Posts.php:203
+msgid "The taxonomy to filter the terms by."
+msgstr "Таксономия для фильтрации терминов."
+
+#: includes/Abilities/Utilities/Posts.php:222
+msgid "The name of the term."
+msgstr "Название термина."
+
+#: includes/Abilities/Utilities/Posts.php:230
+msgid "The group ID of the term."
+msgstr "Идентификатор группы термина."
+
+#: includes/Abilities/Utilities/Posts.php:234
+msgid "The taxonomy ID of the term."
+msgstr "Идентификатор таксономии термина."
+
+#: includes/Abilities/Utilities/Posts.php:238
+msgid "The taxonomy name of the term."
+msgstr "Таксономическое название термина."
+
+#: includes/Abilities/Utilities/Posts.php:242
+msgid "The description of the term."
+msgstr "Описание термина."
+
+#: includes/Abilities/Utilities/Posts.php:250
+msgid "How many times the term is used."
+msgstr "Сколько раз используется этот термин."
+
+#: includes/Abilities/Utilities/Posts.php:254
+msgid "How the term should be filtered."
+msgstr "Как следует фильтровать термин."
+
+#: includes/Abilities/Utilities/Posts.php:277
+msgid "Taxonomy not found."
+msgstr "Таксономия не найдена."
+
+#: includes/Main.php:160
+msgid "Settings"
+msgstr "Настройки"
+
+#: includes/Experiments/Example_Experiment/Example_Experiment.php:37
+msgid "Example Experiment"
+msgstr "Пример эксперимента"
+
+#: includes/Experiments/Example_Experiment/Example_Experiment.php:38
+msgid "Demonstrates the AI experiment system with example hooks and functionality."
+msgstr "Демонстрирует систему экспериментов с искусственным интеллектом с примерами приемов и функций."
+
+#: includes/Experiments/Example_Experiment/Example_Experiment.php:110
+msgid "Example experiment is active!"
+msgstr "Пример эксперимента активен!"
+
+#: includes/Experiments/Title_Generation/Title_Generation.php:40
+msgid "Title Generation"
+msgstr "Генерация заголовков"
+
+#: includes/Experiments/Alt_Text_Generation/Alt_Text_Generation.php:231
+#: includes/Experiments/Alt_Text_Generation/Alt_Text_Generation.php:339
+#: build-scripts/experiments/alt-text-generation-media.js:1
+#: build-scripts/experiments/meta-description.js:3
+#: build-scripts/experiments/title-generation.js:1
+#: build-scripts/features/image-generation.js:5
+#: build-scripts/features/image-generation.js:8
+msgid "Generate"
+msgstr "Генерировать"
+
+#: includes/Abilities/Utilities/Posts.php:69
+msgid "The ID of the post to get the details of."
+msgstr "ID записи, о которой нужно получить подробную информацию."
+
+#: includes/Abilities/Utilities/Posts.php:73
+msgid "The fields to get the details of. Will default to all fields if not provided."
+msgstr "Поля, о которых нужно получить подробную информацию. Будет использоваться по умолчанию для всех полей, если они не указаны."
+
+#: includes/Abilities/Utilities/Posts.php:84
+msgid "The details of the post."
+msgstr "Подробности записи."
+
+#: includes/Abilities/Utilities/Posts.php:88
+msgid "The content of the post."
+msgstr "Содержимое записи."
+
+#: includes/Abilities/Utilities/Posts.php:92
+msgid "The title of the post."
+msgstr "Название записи."
+
+#: includes/Abilities/Utilities/Posts.php:96
+msgid "The slug of the post."
+msgstr "Ярлык записи."
+
+#: includes/Abilities/Utilities/Posts.php:100
+msgid "The author of the post."
+msgstr "Автор записи."
+
+#: includes/Abilities/Utilities/Posts.php:104
+msgid "The type of the post."
+msgstr "Тип записи."
+
+#: includes/Abilities/Utilities/Posts.php:108
+msgid "The excerpt of the post."
+msgstr "Отрывок записи."
+
+#: includes/Abilities/Utilities/Posts.php:191
+msgid "Get the post terms"
+msgstr "Получить термины записи"
+
+#: includes/Abilities/Utilities/Posts.php:192
+msgid "Get the terms of a post based on the post ID and optionally filter by taxonomy."
+msgstr "Получите термины записи на основе ID и при необходимости отфильтровать по таксономии."
+
+#: includes/Abilities/Utilities/Posts.php:199
+msgid "The ID of the post to get the terms of."
+msgstr "ID записи, термины которой необходимо получить."
+
+#: includes/Abilities/Utilities/Posts.php:210
+msgid "An array of WP_Term objects assigned to the post."
+msgstr "Массив объектов WP_Term, присвоенных записи."
+
+#: includes/Abilities/Utilities/Posts.php:218
+msgid "The ID of the term."
+msgstr "ID термина."
+
+#: includes/Abilities/Utilities/Posts.php:226
+msgid "The slug of the term."
+msgstr "Ярлык термина."
+
+#: includes/Abilities/Utilities/Posts.php:246
+msgid "The parent ID of the term."
+msgstr "ID родителя термина."
+
+#: includes/Abilities/Title_Generation/Title_Generation.php:69
+msgid "Generated title suggestion."
+msgstr "Создано предложение названия."
+
+#. translators: %d: Post ID.
+#: includes/Abilities/Content_Classification/Content_Classification.php:159
+#: includes/Abilities/Content_Classification/Content_Classification.php:236
+#: includes/Abilities/Content_Resizing/Content_Resizing.php:161
+#: includes/Abilities/Editorial_Notes/Editorial_Notes.php:207
+#: includes/Abilities/Editorial_Updates/Editorial_Updates.php:155
+#: includes/Abilities/Excerpt_Generation/Excerpt_Generation.php:93
+#: includes/Abilities/Excerpt_Generation/Excerpt_Generation.php:155
+#: includes/Abilities/Image/Generate_Image_Prompt.php:100
+#: includes/Abilities/Image/Generate_Image_Prompt.php:162
+#: includes/Abilities/Meta_Description/Meta_Description.php:117
+#: includes/Abilities/Meta_Description/Meta_Description.php:177
+#: includes/Abilities/Summarization/Summarization.php:109
+#: includes/Abilities/Summarization/Summarization.php:171
+#: includes/Abilities/Title_Generation/Title_Generation.php:98
+#: includes/Abilities/Title_Generation/Title_Generation.php:162
+msgid "Post with ID %d not found."
+msgstr "Запись с ID %d не найдена."
+
+#: includes/Abilities/Title_Generation/Title_Generation.php:120
+msgid "Content is required to generate title suggestions."
+msgstr "Требуется содержимое для создания предложений по названию."
+
+#: includes/Abilities/Utilities/Posts.php:371
+msgid "Post not found."
+msgstr "Запись не найдена."
+
+#. translators: 1: Feature class name, 2: Error message.
+#: includes/Features/Loader.php:152
+msgid "Failed to instantiate feature \"%1$s\": %2$s"
+msgstr "Не удалось создать экземпляр функции \"%1$s\": %2$s"
+
+#. translators: %s: Error message.
+#: includes/Main.php:137
+msgid "AI Plugin initialization failed: %s"
+msgstr "Ошибка инициализации плагина ИИ: %s"
+
+#. Plugin URI of the plugin
+#: ai.php
+msgid "https://github.com/WordPress/ai"
+msgstr "https://github.com/WordPress/ai"
+
+#. Author URI of the plugin
+#: ai.php
+msgid "https://make.wordpress.org/ai/"
+msgstr "https://make.wordpress.org/ai/"
+
+#: includes/Abilities/Title_Generation/Title_Generation.php:47
+msgid "Content to generate title suggestions for."
+msgstr "Содержимое для создания предложений по названию."
+
+#: includes/Abilities/Content_Classification/Content_Classification.php:56
+msgid "Content from this post will be used to generate taxonomy suggestions. This overrides the content parameter if both are provided."
+msgstr "Содержимое этой записи будет использовано для создания предложений по таксономии. Это переопределяет параметр содержимого, если указаны и то и другое."
+
+#: includes/Abilities/Title_Generation/Title_Generation.php:170
+msgid "You do not have permission to generate titles for this post."
+msgstr "У вас нет разрешения на создание заголовков для этой записи."
+
+#: includes/Abilities/Utilities/Posts.php:61
+msgid "Get post details"
+msgstr "Получить подробную информацию о записи"
+
+#: includes/Abilities/Utilities/Posts.php:62
+msgid "Get the details of a post based on the post ID. Optionally, limit the details to specific fields."
+msgstr "Получите подробную информацию о записи на основе её ID. При необходимости ограничьте детали конкретными полями."
+
+#. translators: %1$s: Error message.
+#: includes/Abilities/Utilities/Posts.php:307
+msgid "Error getting terms: %1$s"
+msgstr "Ошибка получения терминов: %1$s"
